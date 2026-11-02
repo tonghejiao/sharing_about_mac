@@ -46,8 +46,6 @@ brew install keepassxc
 brew install apifox
 # 视频播放器
 brew install iina
-# ai
-brew install chatgpt
 # 输入法切换软件
 brew install input-source-pro
 # 状态栏图标管理
