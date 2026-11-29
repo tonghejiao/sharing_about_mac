@@ -34,7 +34,7 @@ brew install --cask mg-chao/tap/snow-shot
 brew install dbeaver-community
 # markdown文档编辑器
 brew install obsidian
-brew install typora
+brew install --cask zennotes/tap/zennotes
 # 浏览器
 brew install helium-browser
 brew install google-chrome
