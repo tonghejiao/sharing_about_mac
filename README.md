@@ -32,8 +32,6 @@ brew trust mg-chao/tap
 brew install --cask mg-chao/tap/snow-shot
 # 数据库客户端
 brew install dbeaver-community
-# 文本编辑器
-brew install zed
 # markdown文档编辑器
 brew install obsidian
 brew install typora
