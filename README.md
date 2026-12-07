@@ -27,6 +27,8 @@ Readest -- epub，mobi文件阅读器
 ```
 ### 使用Homebrew安装
 ```
+# 文本编辑器
+brew install --cask winc
 # 截图软件
 brew trust mg-chao/tap
 brew install --cask mg-chao/tap/snow-shot
