@@ -27,6 +27,8 @@ Readest -- epub，mobi文件阅读器
 ```
 ### 使用Homebrew安装
 ```
+# 输入法
+brew install --cask zoolapp/tap/aime
 # 文本编辑器
 brew install --cask winc
 # 截图软件
@@ -114,13 +116,6 @@ brew install lazygit
 uv tool install sqlit-tui
 ```
 ### 其他方式安装
-#### 输入法
-**小企鹅中州韵版**
-
-安装脚本
-```
-cd /tmp && rm -rf Fcitx5Installer.app && curl -fsSLO https://github.com/fcitx-contrib/fcitx5-macos-installer/releases/download/latest/Fcitx5-Rime.zip && unzip Fcitx5-Rime.zip && open Fcitx5Installer.app
-```
 #### 安装Homebrew
 [安装方案](https://brew-cn.mintimate.cn/)
 #### 安装uv
