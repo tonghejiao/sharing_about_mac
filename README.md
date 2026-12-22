@@ -117,7 +117,7 @@ uv tool install sqlit-tui
 ```
 ### 其他方式安装
 #### 安装Homebrew
-[安装方案](https://brew-cn.mintimate.cn/)
+[安装方案](https://github.com/Mintimate/homebrew-cn)
 #### 安装uv
 ```
 curl -LsSf https://astral.sh/uv/install.sh | sh
