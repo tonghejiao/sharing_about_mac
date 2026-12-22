@@ -28,7 +28,7 @@ Readest -- epub，mobi文件阅读器
 ### 使用Homebrew安装
 ```
 # 输入法
-brew install --cask zoolapp/tap/aime
+brew install --cask squirrel-app
 # 文本编辑器
 brew install --cask winc
 # 截图软件
